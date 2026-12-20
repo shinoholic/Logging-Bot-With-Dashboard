@@ -131,9 +131,9 @@ Join our community Discord server for support and updates:
 
 ## Credits
 
-**Developer**: itsfizys
-- Discord: itsfizys
-- Portfolio: [https://itsfiizys.com](https://itsfiizys.com)
+**Developer**: shinoholic
+- Discord: shinoholic
+- Portfolio: [https://shino.bond](https://shino.bond)
 
 ## License
 
@@ -142,7 +142,7 @@ This project is licensed under the **MIT License** - see below for details:
 ```
 MIT License
 
-Copyright (c) 2025 itsfizys
+Copyright (c) 2025 shinoholic
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -169,4 +169,4 @@ Contributions are welcome! Feel free to open issues and submit pull requests.
 
 ---
 
-**Made with ❤️ by itsfizys**
+**Made with ❤️ by shinoholic**
